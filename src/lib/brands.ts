@@ -1,0 +1,134 @@
+export type Lang = "es" | "en";
+export type Category = "energia" | "industria" | "comercio" | "servicios" | "premium";
+
+export interface Brand {
+  k: string;
+  name: string;
+  logo: string;
+  tile: "light" | "dark";
+  cat: Category;
+  accent: string;
+  url: string;
+  feat?: boolean;
+  role: Record<Lang, string>;
+  tags: Record<Lang, string[]>;
+}
+
+export const BRANDS: Brand[] = [
+  {
+    k: "innobot", name: "INNOBOT", logo: "innobot.png", tile: "light", cat: "energia",
+    accent: "#37A02E", url: "https://innobot.com.mx", feat: true,
+    role: {
+      es: "Automatización, robots colaborativos, accionadores, IA y suministros industriales.",
+      en: "Automation, collaborative robots, actuators, AI and industrial supplies.",
+    },
+    tags: { es: ["Automatización", "Cobots", "IA", "Suministros"], en: ["Automation", "Cobots", "AI", "Supplies"] },
+  },
+  {
+    k: "corasa", name: "CORASA", logo: "corasa.jpg", tile: "light", cat: "industria",
+    accent: "#2F80ED", url: "#", feat: true,
+    role: {
+      es: "Estructura metálica, mantenimiento industrial, obra civil y maquinaria.",
+      en: "Metal structures, industrial maintenance, civil works and machinery.",
+    },
+    tags: { es: ["Estructura metálica", "Mantenimiento", "Obra civil"], en: ["Steel structures", "Maintenance", "Civil works"] },
+  },
+  {
+    k: "solara", name: "SOLARA", logo: "solara.png", tile: "light", cat: "energia",
+    accent: "#F5A623", url: "#",
+    role: {
+      es: "Paneles solares: instalación, asesoría, equipos, mantenimiento y gestión.",
+      en: "Solar panels: installation, advisory, equipment, maintenance and management.",
+    },
+    tags: { es: ["Paneles solares", "Instalación"], en: ["Solar panels", "Installation"] },
+  },
+  {
+    k: "climarac", name: "CLIMARAC", logo: "climarac.png", tile: "light", cat: "industria",
+    accent: "#2F80ED", url: "#",
+    role: {
+      es: "Ingeniería de proyectos HVAC, ventilación y extracción, instalación y mantenimiento.",
+      en: "HVAC project engineering, ventilation and extraction, installation and maintenance.",
+    },
+    tags: { es: ["HVAC", "Ventilación"], en: ["HVAC", "Ventilation"] },
+  },
+  {
+    k: "poliestireno", name: "Poliestireno del Norte", logo: "poliestireno.png", tile: "light", cat: "industria",
+    accent: "#EAB700", url: "https://poliestirenodelnorte.com",
+    role: {
+      es: "Empaque de EPS, líneas de producción exclusivas y productos para construcción. Subsidiaria de BES.",
+      en: "EPS packaging, exclusive production lines and construction products. A BES subsidiary.",
+    },
+    tags: { es: ["EPS", "Líneas de producción"], en: ["EPS", "Production lines"] },
+  },
+  {
+    k: "cig", name: "CIG", logo: "cig.jpg", tile: "dark", cat: "comercio",
+    accent: "#3E5C86", url: "https://cimaig.com",
+    role: {
+      es: "Exportaciones, relaciones internacionales, certificaciones y comercialización global.",
+      en: "Exports, international relations, certifications and global trade.",
+    },
+    tags: { es: ["Exportación", "Certificaciones"], en: ["Export", "Certifications"] },
+  },
+  {
+    k: "escobedo", name: "ESCOBEDO", logo: "escobedo.png", tile: "light", cat: "comercio",
+    accent: "#E0A312", url: "https://escobedo.com.mx",
+    role: {
+      es: "Renta de autos y autobuses, flotillas y servicio de chofer.",
+      en: "Car and bus rental, fleets and chauffeur service.",
+    },
+    tags: { es: ["Flotillas", "Chofer"], en: ["Fleets", "Chauffeur"] },
+  },
+  {
+    k: "laralag", name: "LARALAG", logo: "laralag.png", tile: "dark", cat: "industria",
+    accent: "#37A02E", url: "https://www.laralag.com",
+    role: {
+      es: "Agroquímicos, fertilizantes, sal industrial y sal grado alimenticio.",
+      en: "Agrochemicals, fertilizers, industrial salt and food-grade salt.",
+    },
+    tags: { es: ["Agroquímicos", "Sal industrial"], en: ["Agrochemicals", "Industrial salt"] },
+  },
+  {
+    k: "ubuntu", name: "UBUNTU", logo: "ubuntu.png", tile: "light", cat: "servicios",
+    accent: "#B98A4E", url: "#",
+    role: {
+      es: "Capacitación, consultoría en salud emocional y mental, cursos, talleres y coaching de liderazgo.",
+      en: "Training, emotional and mental health consulting, courses, workshops and leadership coaching.",
+    },
+    tags: { es: ["Capacitación", "Coaching"], en: ["Training", "Coaching"] },
+  },
+  {
+    k: "majestic", name: "The Majestic Marble", logo: "majestic-white.png", tile: "dark", cat: "premium",
+    accent: "#C9A24B", url: "https://www.themajesticmarble.com",
+    role: {
+      es: "Minerales no metálicos: suministro de mármol, granito, ónix y cuarzo.",
+      en: "Non-metallic minerals: supply of marble, granite, onyx and quartz.",
+    },
+    tags: { es: ["Mármol", "Granito", "Ónix"], en: ["Marble", "Granite", "Onyx"] },
+  },
+  {
+    k: "escobar", name: "Escobar Cigars", logo: "escobar.png", tile: "dark", cat: "premium",
+    accent: "#C9A24B", url: "https://www.escobarcigars.com",
+    role: {
+      es: "Puros premium internacionales para directores y gerentes.",
+      en: "Premium international cigars for directors and managers.",
+    },
+    tags: { es: ["Puros premium"], en: ["Premium cigars"] },
+  },
+];
+
+export const CAT_LABEL: Record<Category, Record<Lang, string>> = {
+  energia: { es: "Energía y tecnología", en: "Energy & technology" },
+  industria: { es: "Industria y construcción", en: "Industry & construction" },
+  comercio: { es: "Comercio y logística", en: "Trade & logistics" },
+  servicios: { es: "Servicios", en: "Services" },
+  premium: { es: "Premium", en: "Premium" },
+};
+
+export const FILTERS: { f: "all" | Category; key: string }[] = [
+  { f: "all", key: "f_all" },
+  { f: "industria", key: "f_ind" },
+  { f: "energia", key: "f_ene" },
+  { f: "comercio", key: "f_com" },
+  { f: "servicios", key: "f_ser" },
+  { f: "premium", key: "f_pre" },
+];

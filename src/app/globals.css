@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy-900: #0E1930;
+  --color-navy-800: #16223F;
+  --color-navy-700: #233251;
+  --color-green: #37A02E;
+  --color-green-600: #2C8A26;
+  --color-green-050: #EAF4E8;
+  --color-silver: #C7CDD6;
+  --color-paper: #F5F6F8;
+  --color-paper-2: #EEF0F4;
+  --color-ink: #16203A;
+  --color-muted: #5C6678;
+  --color-line: #E3E7EE;
+  --color-line-2: #D5DAE3;
+
+  --font-display: var(--font-space-grotesk), sans-serif;
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+
+  --ease-premium: cubic-bezier(0.22, 1, 0.36, 1);
+
+  --shadow-soft: 0 1px 2px rgba(16,25,48,.04), 0 2px 8px rgba(16,25,48,.05);
+  --shadow-mid: 0 6px 24px rgba(16,25,48,.08), 0 2px 6px rgba(16,25,48,.05);
+  --shadow-big: 0 18px 50px rgba(16,25,48,.14);
+
+  --animate-marquee: marquee 40s linear infinite;
+  --animate-spin-slow: spin 60s linear infinite;
+  --animate-bob: bob 6s ease-in-out infinite;
+  --animate-pulse-ring: pulseRing 3.4s ease-out infinite;
+
+  @keyframes marquee { to { transform: translateX(-50%); } }
+  @keyframes bob { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+  @keyframes pulseRing {
+    0% { opacity: .5; transform: translate(-50%,-50%) scale(1); }
+    70% { opacity: 0; transform: translate(-50%,-50%) scale(2.4); }
+    100% { opacity: 0; }
+  }
+}
+
+html { scroll-behavior: smooth; }
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+.font-display { font-family: var(--font-display); letter-spacing: -0.03em; }
+::selection { background: color-mix(in srgb, var(--color-green) 24%, white); }
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee, .animate-spin-slow, .animate-bob, .animate-pulse-ring { animation: none !important; }
+}
