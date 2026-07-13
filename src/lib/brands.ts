@@ -25,7 +25,7 @@ export const BRANDS: Brand[] = [
     tags: { es: ["Automatización", "Cobots", "IA", "Suministros"], en: ["Automation", "Cobots", "AI", "Supplies"] },
   },
   {
-    k: "corasa", name: "CORASA", logo: "corasa.jpg", tile: "light", cat: "industria",
+    k: "corasa", name: "CORASA", logo: "corasa.png", tile: "light", cat: "industria",
     accent: "#2F80ED", url: "#", feat: true,
     role: {
       es: "Estructura metálica, mantenimiento industrial, obra civil y maquinaria.",
@@ -61,7 +61,7 @@ export const BRANDS: Brand[] = [
     tags: { es: ["EPS", "Líneas de producción"], en: ["EPS", "Production lines"] },
   },
   {
-    k: "cig", name: "CIG", logo: "cig.jpg", tile: "dark", cat: "comercio",
+    k: "cig", name: "CIG", logo: "cig.png", tile: "dark", cat: "comercio",
     accent: "#3E5C86", url: "https://cimaig.com",
     role: {
       es: "Exportaciones, relaciones internacionales, certificaciones y comercialización global.",

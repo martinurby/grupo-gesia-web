@@ -15,12 +15,12 @@ export function Marquee() {
         </div>
       </div>
       <div className="relative [mask-image:linear-gradient(90deg,transparent,#000_8%,#000_92%,transparent)]">
-        <div className="flex w-max animate-marquee gap-4 hover:[animation-play-state:paused]">
+        <div className="flex w-max animate-marquee gap-5 hover:[animation-play-state:paused]">
           {seq.map((b, i) => (
             <div
               key={i}
               className={cn(
-                "flex h-14 w-[132px] shrink-0 items-center justify-center rounded-xl border p-3 opacity-60 grayscale transition-all duration-300 hover:-translate-y-[3px] hover:opacity-100 hover:shadow-[var(--shadow-mid)] hover:grayscale-0",
+                "flex h-[68px] w-[158px] shrink-0 items-center justify-center rounded-xl border px-5 py-3.5 opacity-95 transition-all duration-300 hover:-translate-y-[3px] hover:opacity-100 hover:shadow-[var(--shadow-mid)]",
                 b.tile === "dark" ? "border-navy-700 bg-navy-800" : "border-line bg-white"
               )}
             >
