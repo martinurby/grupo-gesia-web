@@ -1,7 +1,6 @@
 "use client";
 
 import { useI18n } from "@/lib/i18n";
-import { GesiaMark } from "./icons";
 
 export function Footer() {
   const { t } = useI18n();
@@ -10,15 +9,12 @@ export function Footer() {
       <div className="mx-auto max-w-[1200px] px-7">
         <div className="grid grid-cols-2 gap-8 border-b border-white/[0.08] pb-11 md:grid-cols-[1.4fr_1fr_1fr_1fr]">
           <div>
-            <div className="flex items-center gap-[11px]">
-              <GesiaMark white className="h-[34px] w-[34px]" />
-              <span className="font-display text-xl font-bold leading-none tracking-wide text-white">
-                GESIA
-                <span className="mt-[-3px] block text-[8.5px] font-medium tracking-[0.34em] text-[#6E7A92]">
-                  INDUSTRIAL GROUP
-                </span>
-              </span>
-            </div>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="/brands/gesia/lockup-white.png"
+              alt="Grupo GESIA — Innovación y eficiencia para la industria"
+              className="h-16 w-auto"
+            />
             <p className="mt-4 max-w-[280px] text-sm text-[#8B95A9]">{t("foot_blurb")}</p>
           </div>
 

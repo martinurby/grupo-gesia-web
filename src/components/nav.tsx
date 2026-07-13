@@ -2,7 +2,6 @@
 
 import { useEffect, useState } from "react";
 import { useI18n } from "@/lib/i18n";
-import { GesiaMark } from "./icons";
 import { Magnetic } from "./motion-bits";
 import { cn } from "@/lib/utils";
 
@@ -73,14 +72,9 @@ export function Nav() {
         )}
       >
         <div className="mx-auto flex h-[72px] max-w-[1200px] items-center justify-between px-7">
-          <a href="#top" className="flex items-center gap-[11px]" aria-label="Grupo GESIA">
-            <GesiaMark className="h-[34px] w-[34px]" />
-            <span className="font-display text-xl font-bold leading-none tracking-wide text-navy-800">
-              GESIA
-              <span className="mt-[-3px] block text-[8.5px] font-medium tracking-[0.34em] text-muted">
-                INDUSTRIAL GROUP
-              </span>
-            </span>
+          <a href="#top" className="flex items-center" aria-label="Grupo GESIA">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/brands/gesia/wordmark-navy.png" alt="Grupo GESIA" className="h-7 w-auto" />
           </a>
 
           <nav className="hidden items-center gap-[34px] md:flex">

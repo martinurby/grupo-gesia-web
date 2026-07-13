@@ -3,7 +3,6 @@
 import { motion, useInView } from "motion/react";
 import { useRef } from "react";
 import { BRANDS } from "@/lib/brands";
-import { GesiaMark } from "./icons";
 import { cn } from "@/lib/utils";
 
 const EASE = [0.22, 1, 0.36, 1] as const;
@@ -66,8 +65,9 @@ export function Constellation() {
         </motion.div>
       ))}
 
-      <div className="absolute left-1/2 top-1/2 z-[3] flex h-[120px] w-[120px] -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-[radial-gradient(circle_at_34%_30%,#fff_0%,#e6e9ef_46%,#cfd4dd_74%,#b7bec9_100%)] shadow-[0_12px_40px_rgba(16,25,48,.22),inset_0_2px_8px_rgba(255,255,255,.7)]">
-        <GesiaMark className="h-[66px] w-[66px]" />
+      <div className="absolute left-1/2 top-1/2 z-[3] flex h-[120px] w-[120px] -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-[radial-gradient(circle_at_34%_30%,#fff_0%,#eef0f4_46%,#dfe3ea_74%,#cdd3dc_100%)] shadow-[0_12px_40px_rgba(6,27,65,.22),inset_0_2px_8px_rgba(255,255,255,.7)]">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src="/brands/gesia/iso-navy.png" alt="GESIA" className="h-[54px] w-auto" />
       </div>
     </div>
   );

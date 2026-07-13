@@ -1,12 +1,12 @@
 @import "tailwindcss";
 
 @theme {
-  --color-navy-900: #0E1930;
-  --color-navy-800: #16223F;
-  --color-navy-700: #233251;
-  --color-green: #37A02E;
-  --color-green-600: #2C8A26;
-  --color-green-050: #EAF4E8;
+  --color-navy-900: #04122E;
+  --color-navy-800: #061B41;
+  --color-navy-700: #1B2C55;
+  --color-green: #028E38;
+  --color-green-600: #02772F;
+  --color-green-050: #E6F3EA;
   --color-silver: #C7CDD6;
   --color-paper: #F5F6F8;
   --color-paper-2: #EEF0F4;
