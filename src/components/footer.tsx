@@ -27,7 +27,7 @@ export function Footer() {
           ]} />
 
           <FootCol title={t("foot_more")} links={[
-            ["SOLARA", "#marcas"],
+            ["SOLARA", "https://solaraenergy.mx"],
             ["CLIMARAC", "#marcas"],
             ["CORASA", "#marcas"],
             ["ESCOBEDO", "https://escobedo.com.mx"],

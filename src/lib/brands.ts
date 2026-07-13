@@ -35,12 +35,12 @@ export const BRANDS: Brand[] = [
   },
   {
     k: "solara", name: "SOLARA", logo: "solara.png", tile: "light", cat: "energia",
-    accent: "#F5A623", url: "#",
+    accent: "#FF6B00", url: "https://solaraenergy.mx",
     role: {
-      es: "Paneles solares: instalación, asesoría, equipos, mantenimiento y gestión.",
-      en: "Solar panels: installation, advisory, equipment, maintenance and management.",
+      es: "Soluciones energéticas: sistemas solares, obra electromecánica, mantenimiento industrial y código de red.",
+      en: "Energy solutions: solar systems, electromechanical works, industrial maintenance and grid-code compliance.",
     },
-    tags: { es: ["Paneles solares", "Instalación"], en: ["Solar panels", "Installation"] },
+    tags: { es: ["Sistemas solares", "Electromecánica", "Mantenimiento"], en: ["Solar systems", "Electromechanical", "Maintenance"] },
   },
   {
     k: "climarac", name: "CLIMARAC", logo: "climarac.png", tile: "light", cat: "industria",
