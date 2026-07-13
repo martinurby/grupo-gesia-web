@@ -20,7 +20,7 @@ const inter = Inter({
 export const metadata: Metadata = {
   title: "Grupo GESIA — Innovación y eficiencia para la industria",
   description:
-    "Grupo GESIA reúne 11 marcas aliadas bajo un mismo sello. Un solo punto de contacto para múltiples soluciones industriales.",
+    "Grupo GESIA reúne 12 marcas aliadas bajo un mismo sello. Un solo punto de contacto para múltiples soluciones industriales.",
 };
 
 export default function RootLayout({

@@ -15,8 +15,8 @@ export const DICT: Dict = {
 
   hero_eyebrow: { es: "Comercializadora global · Marca paraguas", en: "Global distributor · Umbrella brand" },
   hero_lead: {
-    es: "Grupo GESIA reúne 11 marcas aliadas bajo un mismo sello. Un solo punto de contacto para resolver múltiples necesidades industriales — de la automatización y la energía a la construcción, la logística y los servicios especializados.",
-    en: "Grupo GESIA brings 11 allied brands together under one name. A single point of contact to solve multiple industrial needs — from automation and energy to construction, logistics and specialized services.",
+    es: "Grupo GESIA reúne 12 marcas aliadas bajo un mismo sello. Un solo punto de contacto para resolver múltiples necesidades industriales — de la automatización y la energía a la construcción, la logística y los servicios especializados.",
+    en: "Grupo GESIA brings 12 allied brands together under one name. A single point of contact to solve multiple industrial needs — from automation and energy to construction, logistics and specialized services.",
   },
   hero_cta1: { es: "Solicitar información", en: "Request information" },
   hero_cta2: { es: "Conocer las marcas", en: "Explore the brands" },
