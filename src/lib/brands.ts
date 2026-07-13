@@ -1,5 +1,5 @@
 export type Lang = "es" | "en";
-export type Category = "energia" | "industria" | "comercio" | "servicios" | "premium";
+export type Category = "energia" | "industria" | "comercio" | "servicios" | "premium" | "alimentos";
 
 export interface Brand {
   k: string;
@@ -97,6 +97,15 @@ export const BRANDS: Brand[] = [
     tags: { es: ["Capacitación", "Coaching"], en: ["Training", "Coaching"] },
   },
   {
+    k: "chilchota", name: "Chilchota", logo: "chilchota.png", tile: "light", cat: "alimentos",
+    accent: "#D42E24", url: "https://chilchota.mx",
+    role: {
+      es: "Alimentos y lácteos: quesos, leche, yoghurts, cremas, mantequillas y bebidas.",
+      en: "Food & dairy: cheeses, milk, yogurts, creams, butters and beverages.",
+    },
+    tags: { es: ["Quesos", "Lácteos", "Alimentos"], en: ["Cheese", "Dairy", "Food"] },
+  },
+  {
     k: "majestic", name: "The Majestic Marble", logo: "majestic-white.png", tile: "dark", cat: "premium",
     accent: "#C9A24B", url: "https://www.themajesticmarble.com",
     role: {
@@ -122,6 +131,7 @@ export const CAT_LABEL: Record<Category, Record<Lang, string>> = {
   comercio: { es: "Comercio y logística", en: "Trade & logistics" },
   servicios: { es: "Servicios", en: "Services" },
   premium: { es: "Premium", en: "Premium" },
+  alimentos: { es: "Alimentos y consumo", en: "Food & consumer" },
 };
 
 export const FILTERS: { f: "all" | Category; key: string }[] = [
@@ -130,5 +140,6 @@ export const FILTERS: { f: "all" | Category; key: string }[] = [
   { f: "energia", key: "f_ene" },
   { f: "comercio", key: "f_com" },
   { f: "servicios", key: "f_ser" },
+  { f: "alimentos", key: "f_ali" },
   { f: "premium", key: "f_pre" },
 ];

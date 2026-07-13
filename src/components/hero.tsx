@@ -75,7 +75,7 @@ export function Hero() {
           <Reveal delay={0.22}>
             <div className="mt-[50px] flex flex-wrap gap-10">
               {[
-                { n: 11, l: "stat1" },
+                { n: 12, l: "stat1" },
                 { n: 8, l: "stat2" },
                 { n: 1, l: "stat3" },
               ].map((s) => (

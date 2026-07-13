@@ -24,7 +24,7 @@ export const DICT: Dict = {
   stat2: { es: "Sectores atendidos", en: "Sectors served" },
   stat3: { es: "Punto de contacto", en: "Point of contact" },
   hub_cap1: { es: "Una sola solicitud conecta con", en: "A single request connects you to" },
-  hub_cap2: { es: "las 11 marcas del grupo.", en: "all 11 brands in the group." },
+  hub_cap2: { es: "las 12 marcas del grupo.", en: "all 12 brands in the group." },
 
   strip_lbl: { es: "Marcas que integran el grupo", en: "Brands within the group" },
 
@@ -44,13 +44,14 @@ export const DICT: Dict = {
   p4p: { es: "Exportación, certificaciones y relaciones comerciales globales a través de nuestra división CIG.", en: "Export, certifications and global trade relationships through our CIG division." },
 
   br_eye: { es: "Nuestras marcas aliadas", en: "Our allied brands" },
-  br_h: { es: "Once especialistas, un mismo estándar", en: "Eleven specialists, one standard" },
+  br_h: { es: "Doce especialistas, un mismo estándar", en: "Twelve specialists, one standard" },
   br_p: { es: "Filtra por sector para encontrar la solución que necesitas.", en: "Filter by sector to find the solution you need." },
   f_all: { es: "Todas", en: "All" },
   f_ind: { es: "Industria y construcción", en: "Industry & construction" },
   f_ene: { es: "Energía y tecnología", en: "Energy & technology" },
   f_com: { es: "Comercio y logística", en: "Trade & logistics" },
   f_ser: { es: "Servicios", en: "Services" },
+  f_ali: { es: "Alimentos", en: "Food" },
   f_pre: { es: "Premium", en: "Premium" },
 
   se_eye: { es: "Sectores que atendemos", en: "Sectors we serve" },
