@@ -42,7 +42,7 @@ export function Footer() {
         </div>
 
         <div className="flex flex-wrap items-center justify-between gap-3 pt-6 text-[13px] text-[#6E7A92]">
-          <span>© 2026 Grupo GESIA · Industrial Group</span>
+          <span>© 2026 Grupo GESIA</span>
           <span>{t("foot_tag")}</span>
         </div>
       </div>
