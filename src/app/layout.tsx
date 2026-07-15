@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Space_Grotesk, Inter } from "next/font/google";
 import "./globals.css";
 import { I18nProvider } from "@/lib/i18n";
+import { BRANDS } from "@/lib/brands";
 
 const spaceGrotesk = Space_Grotesk({
   variable: "--font-space-grotesk",
@@ -19,8 +20,7 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   title: "Grupo GESIA — Innovación y eficiencia para la industria",
-  description:
-    "Grupo GESIA reúne 12 marcas aliadas bajo un mismo sello. Un solo punto de contacto para múltiples soluciones industriales.",
+  description: `Grupo GESIA reúne ${BRANDS.length} marcas aliadas bajo un mismo sello. Un solo punto de contacto para múltiples soluciones industriales.`,
 };
 
 export default function RootLayout({

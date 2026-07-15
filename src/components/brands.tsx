@@ -20,7 +20,7 @@ export function Brands() {
             {t("br_eye")}
           </span>
           <h2 className="my-3.5 font-display text-[clamp(30px,4vw,44px)] font-bold leading-[1.05] text-navy-800">
-            {t("br_h")}
+            {t("br_h").replace("{n}", String(BRANDS.length))}
           </h2>
           <p className="text-[17px] text-muted">{t("br_p")}</p>
         </Reveal>

@@ -15,8 +15,8 @@ export const DICT: Dict = {
 
   hero_eyebrow: { es: "Comercializadora global · Marca paraguas", en: "Global distributor · Umbrella brand" },
   hero_lead: {
-    es: "Grupo GESIA reúne 12 marcas aliadas bajo un mismo sello. Un solo punto de contacto para resolver múltiples necesidades industriales — de la automatización y la energía a la construcción, la logística y los servicios especializados.",
-    en: "Grupo GESIA brings 12 allied brands together under one name. A single point of contact to solve multiple industrial needs — from automation and energy to construction, logistics and specialized services.",
+    es: "Grupo GESIA reúne {n} marcas aliadas bajo un mismo sello. Un solo punto de contacto para resolver múltiples necesidades industriales — de la automatización y la energía a la construcción, la logística y los servicios especializados.",
+    en: "Grupo GESIA brings {n} allied brands together under one name. A single point of contact to solve multiple industrial needs — from automation and energy to construction, logistics and specialized services.",
   },
   hero_cta1: { es: "Solicitar información", en: "Request information" },
   hero_cta2: { es: "Conocer las marcas", en: "Explore the brands" },
@@ -24,7 +24,7 @@ export const DICT: Dict = {
   stat2: { es: "Sectores atendidos", en: "Sectors served" },
   stat3: { es: "Punto de contacto", en: "Point of contact" },
   hub_cap1: { es: "Una sola solicitud conecta con", en: "A single request connects you to" },
-  hub_cap2: { es: "las 12 marcas del grupo.", en: "all 12 brands in the group." },
+  hub_cap2: { es: "las {n} marcas del grupo.", en: "all {n} brands in the group." },
 
   strip_lbl: { es: "Marcas que integran el grupo", en: "Brands within the group" },
 
@@ -44,12 +44,13 @@ export const DICT: Dict = {
   p4p: { es: "Exportación, certificaciones y relaciones comerciales globales a través de nuestra división CIG.", en: "Export, certifications and global trade relationships through our CIG division." },
 
   br_eye: { es: "Nuestras marcas aliadas", en: "Our allied brands" },
-  br_h: { es: "Doce especialistas, un mismo estándar", en: "Twelve specialists, one standard" },
+  br_h: { es: "{n} especialistas, un mismo estándar", en: "{n} specialists, one standard" },
   br_p: { es: "Filtra por sector para encontrar la solución que necesitas.", en: "Filter by sector to find the solution you need." },
   f_all: { es: "Todas", en: "All" },
   f_ind: { es: "Industria y construcción", en: "Industry & construction" },
   f_ene: { es: "Energía y tecnología", en: "Energy & technology" },
   f_com: { es: "Comercio y logística", en: "Trade & logistics" },
+  f_dig: { es: "Software", en: "Software" },
   f_ser: { es: "Servicios", en: "Services" },
   f_ali: { es: "Alimentos", en: "Food" },
   f_pre: { es: "Premium", en: "Premium" },

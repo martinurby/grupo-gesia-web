@@ -2,6 +2,7 @@
 
 import { motion } from "motion/react";
 import { useI18n } from "@/lib/i18n";
+import { BRANDS } from "@/lib/brands";
 import { Magnetic, Reveal, CountUp } from "./motion-bits";
 import { Constellation } from "./constellation";
 
@@ -52,7 +53,9 @@ export function Hero() {
           </h1>
 
           <Reveal delay={0.1}>
-            <p className="mb-8 max-w-[540px] text-[19px] text-muted">{t("hero_lead")}</p>
+            <p className="mb-8 max-w-[540px] text-[19px] text-muted">
+              {t("hero_lead").replace("{n}", String(BRANDS.length))}
+            </p>
           </Reveal>
 
           <Reveal delay={0.16}>
@@ -75,7 +78,7 @@ export function Hero() {
           <Reveal delay={0.22}>
             <div className="mt-[50px] flex flex-wrap gap-10">
               {[
-                { n: 12, l: "stat1" },
+                { n: BRANDS.length, l: "stat1" },
                 { n: 8, l: "stat2" },
                 { n: 1, l: "stat3" },
               ].map((s) => (
@@ -92,7 +95,7 @@ export function Hero() {
           <div id="grupo" />
           <Constellation />
           <p className="max-w-[340px] text-center text-sm text-muted">
-            {t("hub_cap1")} <b className="font-semibold text-navy-800">{t("hub_cap2")}</b>
+            {t("hub_cap1")} <b className="font-semibold text-navy-800">{t("hub_cap2").replace("{n}", String(BRANDS.length))}</b>
           </p>
         </Reveal>
       </div>

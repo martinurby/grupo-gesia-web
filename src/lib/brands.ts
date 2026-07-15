@@ -1,5 +1,5 @@
 export type Lang = "es" | "en";
-export type Category = "energia" | "industria" | "comercio" | "servicios" | "premium" | "alimentos";
+export type Category = "energia" | "industria" | "comercio" | "servicios" | "premium" | "alimentos" | "digital";
 
 export interface Brand {
   k: string;
@@ -97,6 +97,15 @@ export const BRANDS: Brand[] = [
     tags: { es: ["Capacitación", "Coaching"], en: ["Training", "Coaching"] },
   },
   {
+    k: "empathy", name: "Empathy Marketing", logo: "empathy.png", tile: "light", cat: "digital",
+    accent: "#047CB4", url: "#",
+    role: {
+      es: "SaaS, desarrollo web y de software a la medida, y sistemas comerciales digitales.",
+      en: "SaaS, web and custom software development, and digital commercial systems.",
+    },
+    tags: { es: ["SaaS", "Desarrollo web", "Software"], en: ["SaaS", "Web development", "Software"] },
+  },
+  {
     k: "chilchota", name: "Chilchota", logo: "chilchota.png", tile: "light", cat: "alimentos",
     accent: "#D42E24", url: "https://chilchota.mx",
     role: {
@@ -132,6 +141,7 @@ export const CAT_LABEL: Record<Category, Record<Lang, string>> = {
   servicios: { es: "Servicios", en: "Services" },
   premium: { es: "Premium", en: "Premium" },
   alimentos: { es: "Alimentos y consumo", en: "Food & consumer" },
+  digital: { es: "Software y desarrollo", en: "Software & development" },
 };
 
 export const FILTERS: { f: "all" | Category; key: string }[] = [
@@ -139,6 +149,7 @@ export const FILTERS: { f: "all" | Category; key: string }[] = [
   { f: "industria", key: "f_ind" },
   { f: "energia", key: "f_ene" },
   { f: "comercio", key: "f_com" },
+  { f: "digital", key: "f_dig" },
   { f: "servicios", key: "f_ser" },
   { f: "alimentos", key: "f_ali" },
   { f: "premium", key: "f_pre" },
