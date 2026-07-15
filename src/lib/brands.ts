@@ -61,6 +61,15 @@ export const BRANDS: Brand[] = [
     tags: { es: ["EPS", "Líneas de producción"], en: ["EPS", "Production lines"] },
   },
   {
+    k: "atomo", name: "Átomo", logo: "atomo.png", tile: "light", cat: "industria",
+    accent: "#0891B2", url: "#",
+    role: {
+      es: "Fabricante y comercializadora de químicos para la industria: procesos, limpieza y mantenimiento.",
+      en: "Manufacturer and distributor of industrial chemicals: processes, cleaning and maintenance.",
+    },
+    tags: { es: ["Químicos", "Procesos", "Mantenimiento"], en: ["Chemicals", "Processes", "Maintenance"] },
+  },
+  {
     k: "cig", name: "CIG", logo: "cig.png", tile: "dark", cat: "comercio",
     accent: "#3E5C86", url: "https://cimaig.com",
     role: {
@@ -98,7 +107,7 @@ export const BRANDS: Brand[] = [
   },
   {
     k: "empathy", name: "Empathy Marketing", logo: "empathy.png", tile: "light", cat: "digital",
-    accent: "#047CB4", url: "#",
+    accent: "#047CB4", url: "https://empathymarketing.com.mx",
     role: {
       es: "SaaS, desarrollo web y de software a la medida, y sistemas comerciales digitales.",
       en: "SaaS, web and custom software development, and digital commercial systems.",
