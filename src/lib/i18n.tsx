@@ -121,6 +121,7 @@ export function I18nProvider({ children }: { children: React.ReactNode }) {
   useEffect(() => {
     try {
       const s = localStorage.getItem("gesia_lang") as Lang | null;
+      // eslint-disable-next-line react-hooks/set-state-in-effect
       if (s === "en" || s === "es") setLangState(s);
     } catch {}
   }, []);

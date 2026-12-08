@@ -8,7 +8,7 @@ import { IcMail, IcPhone, IcPin, IcCheck } from "./icons";
 import { BRANDS } from "@/lib/brands";
 
 export function Contact() {
-  const { t, lang } = useI18n();
+  const { t } = useI18n();
   const [sent, setSent] = useState(false);
 
   const onSubmit = (e: FormEvent<HTMLFormElement>) => {
