@@ -42,7 +42,7 @@ export function Brands() {
           ))}
         </div>
 
-        <motion.div layout className="grid grid-cols-1 gap-[18px] sm:grid-cols-2 lg:grid-cols-6">
+        <motion.div layout className="flex flex-wrap justify-center gap-[18px]">
           <AnimatePresence mode="popLayout">
             {filtered.map((b) => (
               <motion.a
@@ -57,9 +57,8 @@ export function Brands() {
                 transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] }}
                 style={{ "--accent": b.accent } as CSSProperties}
                 className={cn(
-                  "group relative overflow-hidden rounded-[18px] border border-line bg-white p-6 transition-all duration-300 hover:-translate-y-[6px] hover:border-line-2 hover:shadow-[var(--shadow-big)]",
-                  "sm:col-span-2 lg:col-span-2",
-                  b.feat && "lg:col-span-3"
+                  "group relative flex w-full flex-col overflow-hidden rounded-[18px] border border-line bg-white p-6 transition-all duration-300 hover:-translate-y-[6px] hover:border-line-2 hover:shadow-[var(--shadow-big)]",
+                  "sm:w-[calc(50%-9px)] lg:w-[calc(33.333%-12px)]"
                 )}
               >
                 <span className="absolute left-0 top-0 h-full w-[3px] origin-top scale-y-0 bg-[var(--accent)] transition-transform duration-300 group-hover:scale-y-100" />
@@ -82,7 +81,7 @@ export function Brands() {
                 </div>
                 <h3 className="font-display text-xl font-bold tracking-tight text-navy-800">{b.name}</h3>
                 <p className="my-2 mb-4 text-[13.5px] text-muted">{b.role[lang]}</p>
-                <ul className="flex flex-wrap gap-1.5">
+                <ul className="mt-auto flex flex-wrap gap-1.5">
                   {b.tags[lang].map((tg) => (
                     <li key={tg} className="rounded-[7px] border border-line bg-paper px-2.5 py-1 text-xs text-navy-700">
                       {tg}

@@ -34,8 +34,17 @@ export const BRANDS: Brand[] = [
     tags: { es: ["Automatización", "Control", "Maquinaria"], en: ["Automation", "Control", "Machinery"] },
   },
   {
+    k: "solara", name: "SOLARA", logo: "solara.png", tile: "light", cat: "energia",
+    accent: "#FF6B00", url: "https://solaraenergy.mx",
+    role: {
+      es: "Soluciones energéticas: sistemas solares, obra electromecánica, mantenimiento industrial y código de red.",
+      en: "Energy solutions: solar systems, electromechanical works, industrial maintenance and grid-code compliance.",
+    },
+    tags: { es: ["Sistemas solares", "Electromecánica", "Mantenimiento"], en: ["Solar systems", "Electromechanical", "Maintenance"] },
+  },
+  {
     k: "corasa", name: "CORASA", logo: "corasa.png", tile: "light", cat: "industria",
-    accent: "#2F80ED", url: "#", feat: true,
+    accent: "#2F80ED", url: "#",
     role: {
       es: "Estructura metálica, mantenimiento industrial, obra civil y maquinaria.",
       en: "Metal structures, industrial maintenance, civil works and machinery.",
@@ -59,15 +68,6 @@ export const BRANDS: Brand[] = [
       en: "CNC precision machining and manufacturing: fast quoting from the client's model, automated shop.",
     },
     tags: { es: ["Maquinados CNC", "Precisión", "Manufactura"], en: ["CNC machining", "Precision", "Manufacturing"] },
-  },
-  {
-    k: "solara", name: "SOLARA", logo: "solara.png", tile: "light", cat: "energia",
-    accent: "#FF6B00", url: "https://solaraenergy.mx",
-    role: {
-      es: "Soluciones energéticas: sistemas solares, obra electromecánica, mantenimiento industrial y código de red.",
-      en: "Energy solutions: solar systems, electromechanical works, industrial maintenance and grid-code compliance.",
-    },
-    tags: { es: ["Sistemas solares", "Electromecánica", "Mantenimiento"], en: ["Solar systems", "Electromechanical", "Maintenance"] },
   },
   {
     k: "climarac", name: "CLIMARAC", logo: "climarac.png", tile: "light", cat: "industria",
@@ -97,6 +97,15 @@ export const BRANDS: Brand[] = [
     tags: { es: ["Químicos", "Procesos", "Mantenimiento"], en: ["Chemicals", "Processes", "Maintenance"] },
   },
   {
+    k: "laralag", name: "LARALAG", logo: "laralag.png", tile: "dark", cat: "industria",
+    accent: "#37A02E", url: "https://www.laralag.com",
+    role: {
+      es: "Agroquímicos, fertilizantes, sal industrial y sal grado alimenticio.",
+      en: "Agrochemicals, fertilizers, industrial salt and food-grade salt.",
+    },
+    tags: { es: ["Agroquímicos", "Sal industrial"], en: ["Agrochemicals", "Industrial salt"] },
+  },
+  {
     k: "cig", name: "CIG", logo: "cig.png", tile: "dark", cat: "comercio",
     accent: "#3E5C86", url: "https://cimaig.com",
     role: {
@@ -115,13 +124,13 @@ export const BRANDS: Brand[] = [
     tags: { es: ["Flotillas", "Chofer"], en: ["Fleets", "Chauffeur"] },
   },
   {
-    k: "laralag", name: "LARALAG", logo: "laralag.png", tile: "dark", cat: "industria",
-    accent: "#37A02E", url: "https://www.laralag.com",
+    k: "empathy", name: "Empathy Marketing", logo: "empathy.png", tile: "light", cat: "digital",
+    accent: "#047CB4", url: "https://empathymarketing.com.mx",
     role: {
-      es: "Agroquímicos, fertilizantes, sal industrial y sal grado alimenticio.",
-      en: "Agrochemicals, fertilizers, industrial salt and food-grade salt.",
+      es: "SaaS, desarrollo web y de software a la medida, y sistemas comerciales digitales.",
+      en: "SaaS, web and custom software development, and digital commercial systems.",
     },
-    tags: { es: ["Agroquímicos", "Sal industrial"], en: ["Agrochemicals", "Industrial salt"] },
+    tags: { es: ["SaaS", "Desarrollo web", "Software"], en: ["SaaS", "Web development", "Software"] },
   },
   {
     k: "ubuntu", name: "UBUNTU", logo: "ubuntu.png", tile: "light", cat: "servicios",
@@ -131,15 +140,6 @@ export const BRANDS: Brand[] = [
       en: "Training, emotional and mental health consulting, courses, workshops and leadership coaching.",
     },
     tags: { es: ["Capacitación", "Coaching"], en: ["Training", "Coaching"] },
-  },
-  {
-    k: "empathy", name: "Empathy Marketing", logo: "empathy.png", tile: "light", cat: "digital",
-    accent: "#047CB4", url: "https://empathymarketing.com.mx",
-    role: {
-      es: "SaaS, desarrollo web y de software a la medida, y sistemas comerciales digitales.",
-      en: "SaaS, web and custom software development, and digital commercial systems.",
-    },
-    tags: { es: ["SaaS", "Desarrollo web", "Software"], en: ["SaaS", "Web development", "Software"] },
   },
   {
     k: "chilchota", name: "Chilchota", logo: "chilchota.png", tile: "light", cat: "alimentos",
