@@ -2,6 +2,7 @@ import { Nav } from "@/components/nav";
 import { Hero } from "@/components/hero";
 import { Marquee } from "@/components/marquee";
 import { Value } from "@/components/value";
+import { Reach } from "@/components/reach";
 import { Brands } from "@/components/brands";
 import { Sectors } from "@/components/sectors";
 import { Contact } from "@/components/contact";
@@ -16,6 +17,7 @@ export default function Home() {
         <Hero />
         <Marquee />
         <Value />
+        <Reach />
         <Brands />
         <Sectors />
         <Contact />

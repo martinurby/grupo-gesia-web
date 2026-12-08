@@ -25,6 +25,15 @@ export const BRANDS: Brand[] = [
     tags: { es: ["Automatización", "Cobots", "IA", "Suministros"], en: ["Automation", "Cobots", "AI", "Supplies"] },
   },
   {
+    k: "alpha", name: "Alpha Control y Automatización", logo: "alpha.png", tile: "light", cat: "energia",
+    accent: "#E0A500", url: "#",
+    role: {
+      es: "Integrador de automatización y control: diseña, fabrica, programa y mantiene maquinaria y equipo, con servicio en sitio.",
+      en: "Automation and control integrator: designs, builds, programs and maintains machinery and equipment, with on-site service.",
+    },
+    tags: { es: ["Automatización", "Control", "Maquinaria"], en: ["Automation", "Control", "Machinery"] },
+  },
+  {
     k: "corasa", name: "CORASA", logo: "corasa.png", tile: "light", cat: "industria",
     accent: "#2F80ED", url: "#", feat: true,
     role: {
@@ -32,6 +41,24 @@ export const BRANDS: Brand[] = [
       en: "Metal structures, industrial maintenance, civil works and machinery.",
     },
     tags: { es: ["Estructura metálica", "Mantenimiento", "Obra civil"], en: ["Steel structures", "Maintenance", "Civil works"] },
+  },
+  {
+    k: "jml", name: "JML Construcciones", logo: "jml.png", tile: "light", cat: "industria",
+    accent: "#F2A900", url: "#",
+    role: {
+      es: "Construcción, mantenimiento industrial, proyectos y ampliaciones dentro de planta: obra civil, estructura metálica e instalaciones de servicios.",
+      en: "Construction, industrial maintenance, in-plant projects and expansions: civil works, steel structures and utility installations.",
+    },
+    tags: { es: ["Obra civil", "Estructura metálica", "Mantenimiento"], en: ["Civil works", "Steel structures", "Maintenance"] },
+  },
+  {
+    k: "merum", name: "Merum", logo: "merum.png", tile: "light", cat: "industria",
+    accent: "#64899B", url: "https://www.merum.mx",
+    role: {
+      es: "Maquinados y manufactura de precisión CNC: cotización ágil desde el modelo del cliente, taller automatizado.",
+      en: "CNC precision machining and manufacturing: fast quoting from the client's model, automated shop.",
+    },
+    tags: { es: ["Maquinados CNC", "Precisión", "Manufactura"], en: ["CNC machining", "Precision", "Manufacturing"] },
   },
   {
     k: "solara", name: "SOLARA", logo: "solara.png", tile: "light", cat: "energia",

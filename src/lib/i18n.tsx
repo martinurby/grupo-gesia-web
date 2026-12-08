@@ -15,8 +15,8 @@ export const DICT: Dict = {
 
   hero_eyebrow: { es: "Comercializadora global · Marca paraguas", en: "Global distributor · Umbrella brand" },
   hero_lead: {
-    es: "Grupo GESIA reúne {n} marcas aliadas bajo un mismo sello. Un solo punto de contacto para resolver múltiples necesidades industriales — de la automatización y la energía a la construcción, la logística y los servicios especializados.",
-    en: "Grupo GESIA brings {n} allied brands together under one name. A single point of contact to solve multiple industrial needs — from automation and energy to construction, logistics and specialized services.",
+    es: "Grupo GESIA reúne {n} marcas aliadas bajo un mismo sello: un solo punto de contacto para toda tu operación industrial, de la automatización y la energía a la construcción, los maquinados y los servicios especializados. Raíz regional en La Laguna, con capacidad nacional e internacional.",
+    en: "Grupo GESIA brings together {n} allied brands under one name: a single point of contact for your entire industrial operation, from automation and energy to construction, machining and specialized services. Rooted in La Laguna, with national and international reach.",
   },
   hero_cta1: { es: "Solicitar información", en: "Request information" },
   hero_cta2: { es: "Conocer las marcas", en: "Explore the brands" },
@@ -42,6 +42,16 @@ export const DICT: Dict = {
   p3p: { es: "Marcas con operación real y experiencia comprobada en cada especialidad.", en: "Brands with real operations and demonstrated expertise in each specialty." },
   p4h: { es: "Alcance internacional", en: "International reach" },
   p4p: { es: "Exportación, certificaciones y relaciones comerciales globales a través de nuestra división CIG.", en: "Export, certifications and global trade relationships through our CIG division." },
+
+  reach_eye: { es: "Alcance", en: "Reach" },
+  reach_h: { es: "Un grupo sólido, con alcance que crece contigo", en: "A solid group, with reach that grows with you" },
+  reach_p: { es: "Raíz regional, ejecución nacional y capacidad internacional.", en: "Regional roots, national execution, international capacity." },
+  r1h: { es: "Raíz regional", en: "Regional roots" },
+  r1p: { es: "Operamos desde la Comarca Lagunera, cerca de tu planta y tu operación.", en: "We operate from the Comarca Lagunera, close to your plant and operations." },
+  r2h: { es: "Capacidad nacional", en: "National capacity" },
+  r2p: { es: "Proyectos, suministro y servicio en planta en todo México.", en: "Projects, supply and in-plant service across Mexico." },
+  r3h: { es: "Alcance internacional", en: "International reach" },
+  r3p: { es: "Exportación, certificaciones y relaciones comerciales globales a través de CIG.", en: "Export, certifications and global trade relationships through CIG." },
 
   br_eye: { es: "Nuestras marcas aliadas", en: "Our allied brands" },
   br_h: { es: "{n} especialistas, un mismo estándar", en: "{n} specialists, one standard" },
